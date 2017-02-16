@@ -21,7 +21,7 @@ Install below nuget packages:
 for hosting it on iis
 * install-package microsoft.owin.security.jwt
 jwt support for owin
-* microsoft.owin.cors
+* install-package microsoft.owin.cors
 allow access resources from other origin
 
 
