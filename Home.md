@@ -15,11 +15,11 @@ https://swarg.auth0.com/oauth/ro
 Creating ShipmentsAPI with asp.net web application.
 Install below nuget packages:
 
-install-package microsoft.aspnet.webapi
-install-package microsoft.aspnet.webapi.owin
-install-package microsoft.owin.host.systemweb
-install-package microsoft.owin.security.jwt
-microsoft.owin.cors
+* install-package microsoft.aspnet.webapi
+* install-package microsoft.aspnet.webapi.owin
+* install-package microsoft.owin.host.systemweb
+* install-package microsoft.owin.security.jwt
+* microsoft.owin.cors
 
 
 
