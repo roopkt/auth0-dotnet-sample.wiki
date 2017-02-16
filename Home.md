@@ -18,8 +18,11 @@ Install below nuget packages:
 * install-package microsoft.aspnet.webapi
 * install-package microsoft.aspnet.webapi.owin
 * install-package microsoft.owin.host.systemweb
+for hosting it on iis
 * install-package microsoft.owin.security.jwt
+jwt support for owin
 * microsoft.owin.cors
+allow access resources from other origin
 
 
 
