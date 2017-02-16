@@ -23,7 +23,7 @@ for hosting it on iis
 jwt support for owin
 * install-package microsoft.owin.cors
 allow access resources from other origin
-
+* update-package System.IdentityModel.Tokens.Jwt
 
 
 
