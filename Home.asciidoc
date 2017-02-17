@@ -1,18 +1,13 @@
-# Created account in Auth0
-
-# Created my own domain
+Create account in Auth0
+Create my own domain
 https://swarg.auth0.com/oauth/ro
-
-# Created New Client
-
-# Created New Database
-
-# Added new user to Database 
-
-# Test The User to get Token Id
-
-# Create .net application
+Create New Client
+Create New Database
+Add new user to Database 
+Get User Token Id 
+Create .net application
 Creating ShipmentsAPI with asp.net web application.
+
 Install below nuget packages:
 
 * install-package microsoft.aspnet.webapi
