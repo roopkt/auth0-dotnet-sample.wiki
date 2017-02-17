@@ -24,6 +24,7 @@ jwt support for owin
 * install-package microsoft.owin.cors
 allow access resources from other origin
 * update-package System.IdentityModel.Tokens.Jwt
+* install-package auth0-aspnet-owin
 
 
 
