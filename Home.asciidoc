@@ -1,5 +1,5 @@
 Create account in Auth0
-Create my own domain
+Create your own domain in Auth0 website
 https://swarg.auth0.com/oauth/ro
 Create New Client
 Create New Database
